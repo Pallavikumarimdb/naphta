@@ -1,0 +1,49 @@
+name: Feature request
+description: Propose a new feature or an improvement.
+type: Feature
+labels: [triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to propose a new feature or an improvement to naphta.
+
+        - If something in naphta doesn't work, use the **Bug report** form
+        - If the work doesn't change the behaviour for users, such as a refactoring, a CI change or a docs fix, use the **Task** form
+
+        Before opening an Issue, check that there isn't already one on the same topic. Give it a title that describes the problem, not the solution. See [Opening Issues](https://github.com/mosaico-labs/naphta/blob/main/CONTRIBUTING.md#opening-issues) for more details.
+
+        The Issue gets the `triage` label until a maintainer reviews it.
+  - type: dropdown
+    id: components
+    attributes:
+      label: Components
+      description: The parts of naphta the feature involves.
+      multiple: true
+      options:
+        - Integer types
+        - sqlx
+        - diesel
+        - serde
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: How you would use the feature, and why you need it.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What the feature should do. An example, such as a code sample, helps.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Other solutions you have considered.
